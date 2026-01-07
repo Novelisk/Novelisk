@@ -19,7 +19,7 @@
 <a href="https://www.hackerrank.com/profile/novelisk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="novelisk hackerrank profile" height="30" width="40" /></a>
 </p>
 
-<h2 align="center">< / > Lenguajes:</h2>
+<h2 align="center">< / > Lenguages:</h2>
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,html,css,bash" />
